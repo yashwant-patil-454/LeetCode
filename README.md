@@ -332,6 +332,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0112-path-sum) |
@@ -349,6 +350,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0112-path-sum) |
@@ -571,6 +573,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0112-path-sum) |
@@ -585,6 +588,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0112-path-sum) |
