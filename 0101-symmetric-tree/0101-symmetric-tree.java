@@ -15,34 +15,28 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-        Queue<TreeNode> queue = new LinkedList<>();
         if (root == null) {
             return true;
         }
-        queue.offer(root.left);
-        queue.offer(root.right);
 
-        while (!queue.isEmpty()) {
-            TreeNode left = queue.poll();
-            TreeNode right = queue.poll();
+        return isMirror(root.left, root.right);
+    }
 
-            if (left == null && right == null) {
-                continue;
-            }
+    private boolean isMirror(TreeNode left, TreeNode right) {
 
-            if (left == null || right == null) {
-                return false;
-            }
-
-            if (left.val != right.val) {
-                return false;
-            }
-            queue.offer(left.left);
-            queue.offer(right.right);
-            queue.offer(right.left);
-            queue.offer(left.right);
-
+        if (left == null && right == null) {
+            return true;
         }
-        return true;
+
+        if (left == null || right == null) {
+            return false;
+        }
+
+        if (left.val != right.val) {
+            return false;
+        }
+
+        return isMirror(left.left, right.right)
+                && isMirror(left.right, right.left);
     }
 }
