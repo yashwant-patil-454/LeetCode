@@ -72,8 +72,8 @@ class LRUCache {
         Node next = node.next;
         Node prev = node.prev;
 
-        prev.next = next;
         next.prev = prev;
+        prev.next = next;
 
     }
 
