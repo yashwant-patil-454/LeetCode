@@ -16,6 +16,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0133-clone-graph](https://github.com/yashwant-patil-454/LeetCode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/yashwant-patil-454/LeetCode/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/yashwant-patil-454/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/yashwant-patil-454/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/yashwant-patil-454/LeetCode/tree/master/0242-valid-anagram) |
@@ -144,6 +145,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0023-merge-k-sorted-lists](https://github.com/yashwant-patil-454/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/yashwant-patil-454/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0142-linked-list-cycle-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/yashwant-patil-454/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0876-middle-of-the-linked-list) |
@@ -323,6 +325,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
 | [0303-range-sum-query-immutable](https://github.com/yashwant-patil-454/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/yashwant-patil-454/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0933-number-of-recent-calls](https://github.com/yashwant-patil-454/LeetCode/tree/master/0933-number-of-recent-calls) |
@@ -814,4 +817,8 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/yashwant-patil-454/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
