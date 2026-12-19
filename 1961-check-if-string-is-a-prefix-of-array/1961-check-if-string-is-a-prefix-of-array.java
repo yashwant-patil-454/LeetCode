@@ -5,6 +5,9 @@ class Solution {
             builder.append(str);
             if (builder.toString().length() == s.length() && builder.toString().equals(s)) {
                 return true;
+            } else if (builder.toString().length() > s.length()) {
+                return false;
+
             }
         }
         return false;
