@@ -152,6 +152,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/yashwant-patil-454/LeetCode/tree/master/0203-remove-linked-list-elements) |
+| [0234-palindrome-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/yashwant-patil-454/LeetCode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Math
@@ -200,6 +201,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0025-reverse-nodes-in-k-group](https://github.com/yashwant-patil-454/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/yashwant-patil-454/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0224-basic-calculator](https://github.com/yashwant-patil-454/LeetCode/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/yashwant-patil-454/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Array
@@ -390,6 +392,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0142-linked-list-cycle-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0234-palindrome-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -546,6 +549,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0145-binary-tree-postorder-traversal](https://github.com/yashwant-patil-454/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/yashwant-patil-454/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/yashwant-patil-454/LeetCode/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/yashwant-patil-454/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0394-decode-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/yashwant-patil-454/LeetCode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0678-valid-parenthesis-string) |
