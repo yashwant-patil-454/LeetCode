@@ -93,6 +93,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0709-to-lower-case](https://github.com/yashwant-patil-454/LeetCode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/yashwant-patil-454/LeetCode/tree/master/0844-backspace-string-compare) |
+| [0848-shifting-letters](https://github.com/yashwant-patil-454/LeetCode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/yashwant-patil-454/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yashwant-patil-454/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/yashwant-patil-454/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -267,6 +268,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0628-maximum-product-of-three-numbers](https://github.com/yashwant-patil-454/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0704-binary-search) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/yashwant-patil-454/LeetCode/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0848-shifting-letters](https://github.com/yashwant-patil-454/LeetCode/tree/master/0848-shifting-letters) |
 | [0860-lemonade-change](https://github.com/yashwant-patil-454/LeetCode/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/yashwant-patil-454/LeetCode/tree/master/0877-stone-game) |
 | [0918-maximum-sum-circular-subarray](https://github.com/yashwant-patil-454/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -326,6 +328,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0303-range-sum-query-immutable](https://github.com/yashwant-patil-454/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0410-split-array-largest-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/yashwant-patil-454/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0848-shifting-letters](https://github.com/yashwant-patil-454/LeetCode/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/yashwant-patil-454/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/yashwant-patil-454/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
