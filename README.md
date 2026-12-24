@@ -348,6 +348,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -597,6 +598,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 ## Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -612,6 +614,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 ## Binary Tree
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -844,4 +847,8 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/yashwant-patil-454/LeetCode/tree/master/0146-lru-cache) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
