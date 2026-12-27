@@ -229,6 +229,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0074-search-a-2d-matrix](https://github.com/yashwant-patil-454/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/yashwant-patil-454/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/yashwant-patil-454/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/yashwant-patil-454/LeetCode/tree/master/0120-triangle) |
@@ -707,6 +708,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | ------- |
 | [0067-add-binary](https://github.com/yashwant-patil-454/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/yashwant-patil-454/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0137-single-number-ii) |
 | [0389-find-the-difference](https://github.com/yashwant-patil-454/LeetCode/tree/master/0389-find-the-difference) |
@@ -761,6 +763,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0039-combination-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
 ## Rolling Hash
 |  |
 | ------- |
