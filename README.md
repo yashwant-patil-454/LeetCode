@@ -66,6 +66,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0072-edit-distance](https://github.com/yashwant-patil-454/LeetCode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/yashwant-patil-454/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/yashwant-patil-454/LeetCode/tree/master/0115-distinct-subsequences) |
+| [0131-palindrome-partitioning](https://github.com/yashwant-patil-454/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/yashwant-patil-454/LeetCode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/yashwant-patil-454/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/yashwant-patil-454/LeetCode/tree/master/0179-largest-number) |
@@ -474,6 +475,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0120-triangle](https://github.com/yashwant-patil-454/LeetCode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yashwant-patil-454/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0131-palindrome-partitioning](https://github.com/yashwant-patil-454/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/yashwant-patil-454/LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/yashwant-patil-454/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/yashwant-patil-454/LeetCode/tree/master/0174-dungeon-game) |
@@ -764,6 +766,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0077-combinations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/yashwant-patil-454/LeetCode/tree/master/0131-palindrome-partitioning) |
 ## Rolling Hash
 |  |
 | ------- |
