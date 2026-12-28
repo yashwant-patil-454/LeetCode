@@ -220,6 +220,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0039-combination-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/yashwant-patil-454/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/yashwant-patil-454/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/yashwant-patil-454/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/yashwant-patil-454/LeetCode/tree/master/0055-jump-game) |
@@ -763,6 +764,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0017-letter-combinations-of-a-phone-number](https://github.com/yashwant-patil-454/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/yashwant-patil-454/LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
