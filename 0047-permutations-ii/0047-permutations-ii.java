@@ -1,6 +1,6 @@
 class Solution {
     public List<List<Integer>> permuteUnique(int[] nums) {
-        Set<List<Integer>> result = new HashSet<>();
+        List<List<Integer>> result = new ArrayList<>();
 
         Arrays.sort(nums);
 
@@ -11,7 +11,7 @@ class Solution {
         return new ArrayList<>(result);
     }
 
-    void uniquePermute(Set<List<Integer>> result, List<Integer> list, boolean[] unique, int[] nums) {
+    void uniquePermute(List<List<Integer>> result, List<Integer> list, boolean[] unique, int[] nums) {
 
         if (list.size() == nums.length) {
 
@@ -25,12 +25,12 @@ class Solution {
                 continue;
             }
 
-            //  if (i > 0 &&
-            //         nums[i] == nums[i - 1] &&
-            //       !used[i - 1]) {
+            if (i > 0 &&
+                    nums[i] == nums[i - 1] &&
+                    !unique[i - 1]) {
 
-            // continue;
-            //    }
+                continue;
+            }
 
             list.add(nums[i]);
             unique[i] = true;
