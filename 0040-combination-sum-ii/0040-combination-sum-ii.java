@@ -13,7 +13,6 @@ class Solution {
             return;
         }
 
-        // Sum exceeded target
         if (sum > target) {
             return;
         }
