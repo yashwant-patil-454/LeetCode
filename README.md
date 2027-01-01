@@ -66,6 +66,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0067-add-binary](https://github.com/yashwant-patil-454/LeetCode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/yashwant-patil-454/LeetCode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/yashwant-patil-454/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/yashwant-patil-454/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0131-palindrome-partitioning](https://github.com/yashwant-patil-454/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/yashwant-patil-454/LeetCode/tree/master/0139-word-break) |
@@ -236,6 +237,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0073-set-matrix-zeroes](https://github.com/yashwant-patil-454/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/yashwant-patil-454/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/yashwant-patil-454/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/yashwant-patil-454/LeetCode/tree/master/0118-pascals-triangle) |
@@ -359,6 +361,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/yashwant-patil-454/LeetCode/tree/master/0101-symmetric-tree) |
@@ -734,6 +737,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0064-minimum-path-sum](https://github.com/yashwant-patil-454/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/yashwant-patil-454/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/yashwant-patil-454/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0079-word-search) |
 | [0174-dungeon-game](https://github.com/yashwant-patil-454/LeetCode/tree/master/0174-dungeon-game) |
 | [0221-maximal-square](https://github.com/yashwant-patil-454/LeetCode/tree/master/0221-maximal-square) |
 | [0542-01-matrix](https://github.com/yashwant-patil-454/LeetCode/tree/master/0542-01-matrix) |
@@ -780,6 +784,7 @@ Java solutions for LeetCode problems with detailed explanations and optimized al
 | [0047-permutations-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/yashwant-patil-454/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/yashwant-patil-454/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/yashwant-patil-454/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/yashwant-patil-454/LeetCode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/yashwant-patil-454/LeetCode/tree/master/0131-palindrome-partitioning) |
 ## Rolling Hash
