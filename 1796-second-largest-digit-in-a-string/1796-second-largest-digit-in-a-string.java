@@ -6,7 +6,7 @@ class Solution {
 
         for (char ch : chars) {
             if (Character.isDigit(ch)) {
-                int number = Integer.parseInt(String.valueOf(ch));
+                int number = ch - '0';
                 if (number > firstMax) {
                     secondMax = firstMax;
                     firstMax = number;
